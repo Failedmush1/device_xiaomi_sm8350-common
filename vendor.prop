@@ -207,7 +207,6 @@ ro.vendor.display.hdr.enable=1
 vendor.display.enable_hdr10_gpu_target=1
 ro.vendor.media_performance_class=31
 ro.vendor.display.type=oled
-debug.renderengine.backend=gles
 vendor.display.enable_non_native_color_modes=1
 ro.vendor.sf.enable_fb_scaling=1
 vendor.display.comp_mask=0
