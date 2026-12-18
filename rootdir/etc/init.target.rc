@@ -212,3 +212,13 @@ service vendor.nv_mac /vendor/bin/nv_mac
     user system
     group system inet net_admin wifi net_raw
     oneshot
+
+service vendor.sdcard_rescan /system/bin/blockdev --rereadpt /dev/block/mmcblk1
+    user root
+    group root system
+    oneshot
+    disabled
+    seclabel u:r:init:s0
+
+on property:sys.boot_completed=1
+    start vendor.sdcard_rescan
